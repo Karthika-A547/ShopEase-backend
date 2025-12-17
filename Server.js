@@ -9,7 +9,9 @@ const createDb = require("./config/db");
 createDb();
 
 // middlewares
-app.use(cors());
+app.use(cors({
+      origin:"https://shopease-backend-csp7.onrender.com"
+}));
 app.use(express.json());
 
 // routes
