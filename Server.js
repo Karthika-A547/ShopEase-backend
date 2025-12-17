@@ -10,7 +10,7 @@ createDb();
 
 // middlewares
 app.use(cors({
-      origin:"https://shopease-backend-csp7.onrender.com"
+      origin:"https://shop-ease-frontend-six.vercel.app"
 }));
 app.use(express.json());
 
